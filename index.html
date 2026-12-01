@@ -163,10 +163,18 @@
             {"label":"Dataset generation script","detail":"Generate a reproducible dataset with injected data issues","kind":"PY","href":repoRoot+"/blob/main/miniProjects/1-MLP-RBM-AE/project/generate_data.py"}]},
           {"title":"03 · ANSWERS","items":[{"label":"Project answers","detail":"Placeholder — answer materials are not released yet","kind":"ANSWERS","locked":true}]}
         ],"note":"The Guide section contains the bakery-sales walkthrough and its supporting files. The Project section contains the four wind-turbine assignment files. Keep the notebook, T1.csv and generate_data.py together when running the student project."}
-      ,{"id":"cnn","number":"02","title":"CNN & Transfer Learning","dates":"NOV 02 — NOV 11","state":"soon","stateLabel":"Soon","artKey":"cnn","fileCount":0,"description":"Convolutional Neural Networks and transfer learning.","rows":[
-        {"title":"01 · GUIDE","items":[{"label":"CNN and transfer learning guide","detail":"Placeholder — guided material will be added here","kind":"IPYNB","locked":true}]},
-        {"title":"02 · PROJECT","items":[{"label":"Student project files","detail":"Placeholder — assignment materials will be added here","kind":"PROJECT","locked":true}]},
-        {"title":"03 · ANSWERS","items":[{"label":"Project answers","detail":"Placeholder — answer materials are not released yet","kind":"ANSWERS","locked":true}]}],"note":"This project has not been released yet."},
+      ,{"id":"cnn","number":"02","title":"CNN & Transfer Learning","dates":"NOV 02 — NOV 11","state":"available","stateLabel":"","artKey":"cnn","fileCount":5,
+        "description":"Classify six types of steel surface defects with convolutional neural networks. The guide introduces CNN operations and transfer learning; the student assignment applies these methods to the NEU-CLS steel-defect dataset.",
+        "rows":[
+          {"title":"01 · GUIDE","items":[
+            {"label":"CNN and transfer learning guide","detail":"Guided CNN walkthrough using the Intel Image Classification dataset","kind":"IPYNB","href":repoRoot+"/blob/main/miniProjects/2-CNN-Transfer-Learning/g/proj2-g.ipynb"},
+            {"label":"Guide data helper","detail":"Supporting image-data preparation script for the guide","kind":"PY","href":repoRoot+"/blob/main/miniProjects/2-CNN-Transfer-Learning/g/data_changer.py"}]},
+          {"title":"02 · PROJECT","items":[
+            {"label":"Student project brief","detail":"PDF instructions for the NEU-CLS steel-surface-defect assignment","kind":"PDF","href":repoRoot+"/blob/main/miniProjects/2-CNN-Transfer-Learning/project/proj2-q.pdf"},
+            {"label":"Student question notebook","detail":"Persian assignment notebook and coding tasks","kind":"IPYNB","href":repoRoot+"/blob/main/miniProjects/2-CNN-Transfer-Learning/project/proj2-q.ipynb"},
+            {"label":"Project data helper","detail":"Supporting script for preparing the NEU-CLS images and splits","kind":"PY","href":repoRoot+"/blob/main/miniProjects/2-CNN-Transfer-Learning/project/data_changer.py"}]},
+          {"title":"03 · ANSWERS","items":[{"label":"Project answers","detail":"Instructor reference solution remains private","kind":"ANSWERS","locked":true}]}
+        ],"note":"The guide uses the Intel Image Classification dataset to demonstrate CNNs and transfer learning. The student assignment uses NEU-CLS (six steel-defect classes); download NEU-CLS, not NEU-DET. Extract a RAR archive manually into data/raw/ or place a ZIP at data/NEU-CLS.zip. The instructor answer notebook is kept in the private course repository."},
       {"id":"yolo","number":"03","title":"YOLO & U-Net","dates":"NOV 12 — NOV 21","state":"soon","stateLabel":"Soon","artKey":"yoloUnet","fileCount":0,"description":"Object detection with YOLO and image segmentation with U-Net.","rows":[
         {"title":"01 · GUIDE","items":[{"label":"YOLO and U-Net guide","detail":"Placeholder — guided material will be added here","kind":"IPYNB","locked":true}]},
         {"title":"02 · PROJECT","items":[{"label":"Student project files","detail":"Placeholder — assignment materials will be added here","kind":"PROJECT","locked":true}]},
