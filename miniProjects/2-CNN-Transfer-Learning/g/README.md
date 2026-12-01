@@ -1,5 +1,10 @@
 # CNN & Transfer Learning — Guide
 
-**Placeholder — not released yet.**
+The guide notebook introduces convolution operations, CNN construction, evaluation, and transfer learning.
 
-This folder is reserved for the guided notebook and any supporting files.
+## Files
+
+- `proj2-g.ipynb` — guided CNN walkthrough using the Intel Image Classification dataset.
+- `data_changer.py` — supporting data-preparation helper used by the guide.
+
+The guide's natural-scene dataset is separate from the NEU-CLS steel-defect dataset used in the student assignment. Read the project-level README before preparing the student data.
