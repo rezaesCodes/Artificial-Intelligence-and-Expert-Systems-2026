@@ -1,5 +1,5 @@
 # CNN & Transfer Learning — Answers
 
-**Placeholder — not released yet.**
+The completed instructor reference solution is maintained in the private course repository.
 
-This folder is reserved for the completed reference solution and supporting answer files.
+This public folder intentionally does not contain the instructor answer notebook or private grading material.
