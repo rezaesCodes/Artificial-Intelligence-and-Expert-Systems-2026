@@ -5,5 +5,5 @@ This mini-project uses daily bakery revenue data to demonstrate an MLP for predi
 ## Sections
 
 - [Guide (`g/`)](g/) — available now; includes the notebook and supporting CSV files.
-- [Student project (`project/`)](project/) — placeholder for the student assignment.
-- [Answers (`answers/`)](answers/) — placeholder for reference answers.
+- [Student project (`project/`)](project/) — student-facing assignment files.
+- [Answers (`answers/`)](answers/) — completed instructor reference notebook.
