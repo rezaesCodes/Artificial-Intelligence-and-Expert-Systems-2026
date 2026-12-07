@@ -1,5 +1,7 @@
 # MLP · RBM · Autoencoder — Answers
 
-**Placeholder — not released yet.**
+The completed instructor reference notebook is available here:
 
-This folder is reserved for the completed reference notebook and any supporting answer files. Do not treat this placeholder as an answer key.
+- [02_Instructor_Reference_v3.ipynb](02_Instructor_Reference_v3.ipynb)
+
+This is the reference solution for the MLP, RBM, and Autoencoder project.
