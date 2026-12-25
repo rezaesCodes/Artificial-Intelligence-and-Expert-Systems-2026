@@ -1,5 +1,5 @@
 # RNN, LSTM & GRU — Answers
 
-**Placeholder — not released yet.**
+**Not included in the public release.**
 
-This folder is reserved for the completed reference solution and supporting answer files.
+The Part 4 instructor answer notebook is intentionally withheld. The guide, assignment PDF, and student datasets are available in their respective folders.
