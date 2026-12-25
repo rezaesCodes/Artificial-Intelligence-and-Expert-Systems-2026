@@ -46,6 +46,7 @@
     .project-card.locked:not(:disabled):hover{transform:none}
     .project-card:focus-visible{outline:2px solid #dce7ff;outline-offset:5px;border-radius:14px}
     .project-card:disabled{cursor:not-allowed;opacity:.58}
+    .project-card.rejected{opacity:1;cursor:not-allowed}
     .rejection-stamp{position:absolute;left:50%;top:50%;z-index:8;width:132%;padding:8px 4px 7px;transform:translate(-50%,-50%) rotate(-45deg);border:4px double #b51625;outline:1px solid #b51625;outline-offset:-7px;background:rgba(255,246,246,.9);color:#b51625;text-align:center;box-shadow:0 3px 10px rgba(40,0,0,.25);pointer-events:none}
     .rejection-stamp strong{display:block;font-size:clamp(12px,1.15vw,17px);line-height:1.05;font-weight:950;letter-spacing:.15em}
     .rejection-stamp small{display:block;margin-top:4px;font-size:clamp(5px,.58vw,8px);line-height:1.1;font-weight:900;letter-spacing:.08em}
@@ -214,7 +215,7 @@
         const disabled=p.state==='locked'||p.state==='rejected';
         const art=modelArt[p.artKey]||'';
         const packageMarkup='<span class="mailer '+(p.state==='available'?'mailer-open':'mailer-sealed')+'"><span class="mailer-top-strip"></span><span class="mailer-perforation"></span><span class="mailer-scissors" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.7"/><circle cx="6" cy="18" r="2.7"/><path d="M8.2 7.8L20 19M8.2 16.2L20 5"/></svg></span><span class="mailer-cut-edge"></span></span>';
-        return '<button class="project-card '+(p.state==='available'?'active':'locked')+'" type="button" data-project="'+p.id+'" '+(disabled?'disabled aria-disabled="true"':'aria-haspopup="dialog"')+' aria-label="'+p.title+(p.stamp?', rejected — skipped due to time':disabled?', unavailable':', open materials')+'">'+
+        return '<button class="project-card '+(p.state==='available'?'active':'locked')+(p.stamp?' rejected':'')+'" type="button" data-project="'+p.id+'" '+(disabled?'disabled aria-disabled="true"':'aria-haspopup="dialog"')+' aria-label="'+p.title+(p.stamp?', rejected — skipped due to time':disabled?', unavailable':', open materials')+'">'+
           '<span class="folder-stage" aria-hidden="true">'+packageMarkup+'<span class="project-art">'+art+'</span>'+(p.stamp?'<span class="rejection-stamp"><strong>REJECTED</strong><small>SKIPPED DUE TO TIME</small></span>':'')+'</span>'+
           '<span class="project-meta"><strong>'+p.title+'</strong><span class="project-date">'+p.dates+'</span>'+(p.stateLabel?'<span class="project-state">'+p.stateLabel+'</span>':'')+'</span></button>';
       }).join('');
