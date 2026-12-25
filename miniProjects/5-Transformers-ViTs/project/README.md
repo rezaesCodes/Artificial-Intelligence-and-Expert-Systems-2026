@@ -1,5 +1,3 @@
 # Transformers & ViTs — Student Project
 
-**Placeholder — not released yet.**
-
-This folder is reserved for the assignment brief, student notebook/template, and required datasets.
+**Skipped due to limited time.** No assignment brief, notebook, or dataset was released.
