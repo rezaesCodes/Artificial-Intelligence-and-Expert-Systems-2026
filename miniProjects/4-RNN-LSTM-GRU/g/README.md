@@ -1,5 +1,8 @@
 # RNN, LSTM & GRU — Guide
 
-**Placeholder — not released yet.**
+**Status: available**
 
-This folder is reserved for the guided notebook and any supporting files.
+- [Guided notebook](proj4-g.ipynb)
+- [SMS message corpus](SMSSpamCollection)
+
+Keep the corpus file in this folder when running the guide notebook.
