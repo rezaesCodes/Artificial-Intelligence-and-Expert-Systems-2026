@@ -1,9 +1,7 @@
 # Project 5 — Transformers & ViTs
 
-This mini-project will cover Transformer architectures and Vision Transformers (ViTs).
+**SKIPPED DUE TO LIMITED TIME**
 
-## Sections
+This project was not released because of limited time. No guide, student assignment, dataset, or instructor answer materials are available.
 
-- [Guide (`g/`)](g/) — placeholder for the guided walkthrough.
-- [Student project (`project/`)](project/) — placeholder for assignment materials.
-- [Answers (`answers/`)](answers/) — placeholder for reference answers.
+The Masters public release ends with Project 4.
