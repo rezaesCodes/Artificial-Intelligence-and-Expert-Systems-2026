@@ -46,6 +46,9 @@
     .project-card.locked:not(:disabled):hover{transform:none}
     .project-card:focus-visible{outline:2px solid #dce7ff;outline-offset:5px;border-radius:14px}
     .project-card:disabled{cursor:not-allowed;opacity:.58}
+    .rejection-stamp{position:absolute;left:50%;top:50%;z-index:8;width:132%;padding:8px 4px 7px;transform:translate(-50%,-50%) rotate(-45deg);border:4px double #b51625;outline:1px solid #b51625;outline-offset:-7px;background:rgba(255,246,246,.9);color:#b51625;text-align:center;box-shadow:0 3px 10px rgba(40,0,0,.25);pointer-events:none}
+    .rejection-stamp strong{display:block;font-size:clamp(12px,1.15vw,17px);line-height:1.05;font-weight:950;letter-spacing:.15em}
+    .rejection-stamp small{display:block;margin-top:4px;font-size:clamp(5px,.58vw,8px);line-height:1.1;font-weight:900;letter-spacing:.08em}
     .folder-stage{width:100%;aspect-ratio:210/297;position:relative;isolation:isolate;transition:filter .22s,opacity .22s}
     .project-card:not(:disabled):hover .folder-stage{filter:brightness(1.04)}
     .project-card.locked:not(:disabled):hover .folder-stage{filter:none}
@@ -173,7 +176,7 @@
             {"label":"Student project brief","detail":"PDF instructions for the NEU-CLS steel-surface-defect assignment","kind":"PDF","href":repoRoot+"/blob/main/miniProjects/2-CNN-Transfer-Learning/project/proj2-q.pdf"},
             {"label":"Student question notebook","detail":"Persian assignment notebook and coding tasks","kind":"IPYNB","href":repoRoot+"/blob/main/miniProjects/2-CNN-Transfer-Learning/project/proj2-q.ipynb"},
             {"label":"Project data helper","detail":"Supporting script for preparing the NEU-CLS images and splits","kind":"PY","href":repoRoot+"/blob/main/miniProjects/2-CNN-Transfer-Learning/project/data_changer.py"}]},
-          {"title":"03 · ANSWERS","items":[{"label":"Project answers","detail":"Instructor reference solution remains private","kind":"ANSWERS","locked":true}]}
+          {"title":"03 · ANSWERS","items":[{"label":"Instructor solution notebook","detail":"Completed public reference solution","kind":"IPYNB","href":repoRoot+"/blob/main/miniProjects/2-CNN-Transfer-Learning/answers/proj2-s.ipynb"}]}
         ],"note":"The guide uses the Intel Image Classification dataset to demonstrate CNNs and transfer learning. The student assignment uses NEU-CLS (six steel-defect classes); download NEU-CLS, not NEU-DET. Extract a RAR archive manually into data/raw/ or place a ZIP at data/NEU-CLS.zip. The instructor answer notebook is kept in the private course repository."},
       {"id":"yolo","number":"03","title":"YOLO & U-Net","dates":"NOV 12 — NOV 21","state":"available","stateLabel":"","artKey":"yoloUnet","fileCount":6,"description":"Explore image segmentation with U-Net, ResNet18 transfer learning, and YOLOv8n-seg through a guided notebook and a practical student assignment.","rows":[
         {"title":"01 · GUIDE","items":[
@@ -183,13 +186,19 @@
           {"label":"Student project brief","detail":"Project 3 assignment and required tasks","kind":"PDF","href":repoRoot+"/blob/main/miniProjects/3-YOLO-UNet/q/proj3-q.pdf"},
           {"label":"Dataset archive · part 1","detail":"First part of the student dataset archive","kind":"ZIP.001","href":repoRoot+"/blob/main/miniProjects/3-YOLO-UNet/q/data.zip.001"},
           {"label":"Dataset archive · part 2","detail":"Second part of the student dataset archive; download both parts","kind":"ZIP.002","href":repoRoot+"/blob/main/miniProjects/3-YOLO-UNet/q/data.zip.002"}]},
-        {"title":"03 · ANSWERS","items":[{"label":"Instructor answers","detail":"Reference answers remain in the private course repository","kind":"ANSWERS","locked":true}]}
+        {"title":"03 · ANSWERS","items":[{"label":"Instructor solution notebook","detail":"Completed public YOLO and U-Net reference solution","kind":"IPYNB","href":repoRoot+"/blob/main/miniProjects/3-YOLO-UNet/answers/proj3-s.ipynb"}]}
       ],"note":"The guide introduces semantic segmentation with U-Net, ResNet18 transfer learning and YOLOv8n-seg. The Questions folder contains the student assignment and a dataset archive split into two parts; download both parts and keep their filenames unchanged. Instructor answers are not published."},
-      {"id":"rnn","number":"04","title":"RNN · LSTM · GRU","dates":"NOV 22 — DEC 01","state":"soon","stateLabel":"Soon","artKey":"recurrent","fileCount":0,"description":"Sequence modelling with Recurrent Neural Networks, LSTMs, and GRUs.","rows":[
-        {"title":"01 · GUIDE","items":[{"label":"RNN, LSTM and GRU guide","detail":"Placeholder — guided material will be added here","kind":"IPYNB","locked":true}]},
-        {"title":"02 · PROJECT","items":[{"label":"Student project files","detail":"Placeholder — assignment materials will be added here","kind":"PROJECT","locked":true}]},
-        {"title":"03 · ANSWERS","items":[{"label":"Project answers","detail":"Placeholder — answer materials are not released yet","kind":"ANSWERS","locked":true}]}],"note":"This project has not been released yet."},
-      {"id":"transformers","number":"05","title":"Transformers & ViTs","dates":"DEC 02 — DEC 11","state":"soon","stateLabel":"Soon","artKey":"transformer","fileCount":0,"description":"Transformer architectures and Vision Transformers (ViTs).","rows":[
+      {"id":"rnn","number":"04","title":"RNN · LSTM · GRU","dates":"NOV 22 — DEC 01","state":"available","stateLabel":"","artKey":"recurrent","fileCount":5,"description":"The guide and student materials for sequence classification with recurrent neural networks, LSTMs and GRUs are now available.","rows":[
+        {"title":"01 · GUIDE","items":[
+          {"label":"RNN, LSTM and GRU guide notebook","detail":"Guided sequence-modelling walkthrough","kind":"IPYNB","href":repoRoot+"/blob/main/miniProjects/4-RNN-LSTM-GRU/g/proj4-g.ipynb"},
+          {"label":"Guide corpus","detail":"SMS message corpus used by the guide notebook","kind":"TXT","href":repoRoot+"/blob/main/miniProjects/4-RNN-LSTM-GRU/g/SMSSpamCollection"}]},
+        {"title":"02 · PROJECT","items":[
+          {"label":"Student assignment PDF","detail":"Project 4 student brief","kind":"PDF","href":repoRoot+"/blob/main/miniProjects/4-RNN-LSTM-GRU/project/proj4-q.pdf"},
+          {"label":"Training dataset","detail":"Labeled training messages","kind":"TXT","href":repoRoot+"/blob/main/miniProjects/4-RNN-LSTM-GRU/project/train_5500.label"},
+          {"label":"Test dataset","detail":"Held-out labeled test messages","kind":"TXT","href":repoRoot+"/blob/main/miniProjects/4-RNN-LSTM-GRU/project/TREC_10.label"}]},
+        {"title":"03 · ANSWERS","items":[{"label":"Instructor answer","detail":"Part 4 answer notebook is intentionally not included in the public release","kind":"ANSWERS","locked":true}]}
+      ],"note":"Part 4 is released with its guide notebook, supporting SMS corpus, student assignment PDF, and both labeled datasets. The instructor answer notebook is the only Part 4 component withheld from this public repository."},
+      {"id":"transformers","number":"05","title":"Transformers & ViTs","dates":"NOT RELEASED","state":"rejected","stateLabel":"Skipped due to time","artKey":"transformer","fileCount":0,"stamp":true,"description":"This release was skipped because of limited time. No student assignment materials were released.","note":"Project 5 was skipped due to limited time and is not part of the published course releases.","description":"Transformer architectures and Vision Transformers (ViTs).","rows":[
         {"title":"01 · GUIDE","items":[{"label":"Transformers and ViTs guide","detail":"Placeholder — guided material will be added here","kind":"IPYNB","locked":true}]},
         {"title":"02 · PROJECT","items":[{"label":"Student project files","detail":"Placeholder — assignment materials will be added here","kind":"PROJECT","locked":true}]},
         {"title":"03 · ANSWERS","items":[{"label":"Project answers","detail":"Placeholder — answer materials are not released yet","kind":"ANSWERS","locked":true}]}],"note":"This project has not been released yet."}
@@ -202,11 +211,11 @@
 
     function renderProjects(){
       grid.innerHTML=projects.map(p=>{
-        const disabled=p.state==='locked';
+        const disabled=p.state==='locked'||p.state==='rejected';
         const art=modelArt[p.artKey]||'';
         const packageMarkup='<span class="mailer '+(p.state==='available'?'mailer-open':'mailer-sealed')+'"><span class="mailer-top-strip"></span><span class="mailer-perforation"></span><span class="mailer-scissors" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.7"/><circle cx="6" cy="18" r="2.7"/><path d="M8.2 7.8L20 19M8.2 16.2L20 5"/></svg></span><span class="mailer-cut-edge"></span></span>';
-        return '<button class="project-card '+(p.state==='available'?'active':'locked')+'" type="button" data-project="'+p.id+'" '+(disabled?'disabled aria-disabled="true"':'aria-haspopup="dialog"')+' aria-label="'+p.title+(disabled?', coming soon':', open materials')+'">'+
-          '<span class="folder-stage" aria-hidden="true">'+packageMarkup+'<span class="project-art">'+art+'</span></span>'+
+        return '<button class="project-card '+(p.state==='available'?'active':'locked')+'" type="button" data-project="'+p.id+'" '+(disabled?'disabled aria-disabled="true"':'aria-haspopup="dialog"')+' aria-label="'+p.title+(p.stamp?', rejected — skipped due to time':disabled?', unavailable':', open materials')+'">'+
+          '<span class="folder-stage" aria-hidden="true">'+packageMarkup+'<span class="project-art">'+art+'</span>'+(p.stamp?'<span class="rejection-stamp"><strong>REJECTED</strong><small>SKIPPED DUE TO TIME</small></span>':'')+'</span>'+
           '<span class="project-meta"><strong>'+p.title+'</strong><span class="project-date">'+p.dates+'</span>'+(p.stateLabel?'<span class="project-state">'+p.stateLabel+'</span>':'')+'</span></button>';
       }).join('');
       grid.querySelectorAll('button[data-project]:not(:disabled)').forEach(b=>b.addEventListener('click',()=>openProject(b.dataset.project,b)));
