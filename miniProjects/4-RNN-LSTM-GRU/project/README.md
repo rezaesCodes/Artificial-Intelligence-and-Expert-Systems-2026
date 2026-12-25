@@ -1,5 +1,9 @@
 # RNN, LSTM & GRU — Student Project
 
-**Placeholder — not released yet.**
+**Status: available**
 
-This folder is reserved for the assignment brief, student notebook/template, and required datasets.
+- [Student assignment PDF](proj4-q.pdf)
+- [Training dataset](train_5500.label)
+- [Held-out test dataset](TREC_10.label)
+
+Keep both labeled data files with the assignment materials when running the project.
