@@ -1,5 +1,5 @@
 # YOLO & U-Net — Answers
 
-**Placeholder — not released yet.**
+The completed instructor reference solution is publicly available:
 
-This folder is reserved for the completed reference solution and supporting answer files.
+- [Project 3 answer notebook](proj3-s.ipynb)
