@@ -1,5 +1,7 @@
 # Project 3 — YOLO & U-Net
 
+**Status: released**
+
 This mini-project introduces semantic image segmentation with U-Net, transfer learning with ResNet18, and YOLOv8n-seg.
 
 ## Student-facing materials
@@ -14,4 +16,4 @@ Download both student dataset parts and keep the filenames unchanged. The two pa
 
 ## Instructor materials
 
-Instructor answers are maintained separately in the private course repository and are not published here.
+- [Completed instructor answer notebook](answers/proj3-s.ipynb)
