@@ -1,5 +1,3 @@
 # Transformers & ViTs — Guide
 
-**Placeholder — not released yet.**
-
-This folder is reserved for the guided notebook and any supporting files.
+**Skipped due to limited time.** No guide notebook or supporting files were released.
