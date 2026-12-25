@@ -8,7 +8,7 @@ This mini-project introduces convolutional neural networks and transfer learning
 
 - [Guide](g/) — a guided CNN and transfer-learning walkthrough.
 - [Student project](project/) — the NEU-CLS assignment brief, question notebook, and data helper.
-- [Answers](answers/) — instructor reference answers are kept in the private course repository.
+- [Answers](answers/) — completed instructor reference solution is publicly available.
 
 ## Important dataset distinction
 
